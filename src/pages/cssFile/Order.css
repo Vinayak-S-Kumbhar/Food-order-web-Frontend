@@ -1,0 +1,100 @@
+.checkout-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 80px;
+}
+.Deliveryinfo{
+    margin-bottom: 20px;
+}
+.left, .right {
+  width: 45%;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #878383;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.right .line {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 1.1rem;
+}
+
+.button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  background: #ff6b3d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.cart-hed{
+  margin-bottom: 10px;
+}
+/* ===== PAYMENT METHOD FIX ===== */
+
+.payment-method{
+  margin-top: 20px;
+}
+.pm-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.pm-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+
+    padding: 16px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    background: #fff;
+
+    position: relative;
+}
+
+.pm-item * {
+    all: unset;            
+}
+
+.pm-item input[type="radio"] {
+    all: revert;   
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.pm-text {
+    display: flex;
+    flex-direction: column ;
+}
+
+.pm-title {
+    font-size: 15px;
+    font-weight: 600 ;
+    color: #222;
+}
+
+.pm-desc {
+    font-size: 13px;
+    color: #777;
+    margin-top: 4px;
+}

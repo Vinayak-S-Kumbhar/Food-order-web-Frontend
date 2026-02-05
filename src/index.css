@@ -11,3 +11,54 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+.hero {
+  background: orange;
+  color: white;
+  padding: 80px;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+.menu-categories {
+  display: flex;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.category {
+  cursor: pointer;
+  text-align: center;
+}
+
+.category img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+.items-page {
+  padding: 50px;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.item-card {
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}

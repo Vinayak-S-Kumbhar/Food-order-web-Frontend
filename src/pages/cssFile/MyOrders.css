@@ -1,0 +1,97 @@
+/* PAGE LAYOUT */
+.order-container {
+  width: 100%;
+  padding: 40px 120px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.orders-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.error-message {
+  color: red;
+  font-size: 18px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* ORDER LIST */
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ORDER CARD */
+.order-card {
+  width: 100%;
+  border: 2px solid #e7d7c9;        /* Soft beige border like screenshot */
+  border-radius: 8px;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT ICON + TEXT */
+.order-left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.order-box-img {
+  width: 60px;
+  height: 60px;
+}
+
+.order-food {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+/* PRICE */
+.order-price {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ITEMS */
+.order-items {
+  font-size: 16px;
+  color: #6f6f6f;
+}
+
+/* STATUS */
+.order-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  color: #d62828;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #d62828;
+  border-radius: 50%;
+}
+
+/* TRACK ORDER BUTTON */
+.track-btn {
+  background: #f8d7d9;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.track-btn:hover {
+  background: #f7bfc4;
+}

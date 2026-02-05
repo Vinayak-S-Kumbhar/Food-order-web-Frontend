@@ -1,0 +1,54 @@
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+.add-form {
+  max-width: 600px;
+}
+
+.field {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.field input,
+.field textarea,
+.field select {
+  padding: 10px;
+  margin : 8px 0px;
+  border: 1px solid #ccc;
+
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.preview-img {
+  margin-top: 10px;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+.add-item-btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

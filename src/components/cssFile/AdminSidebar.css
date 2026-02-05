@@ -1,0 +1,37 @@
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  background: #fff;
+}
+
+
+.sub {
+  font-size: 1.5rem;
+  font-weight: bolder;
+  color: black;
+  margin-bottom: 30px;
+}
+
+.nav-btn {
+  display: block;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  text-decoration: none;
+  color: black;
+  border-radius: 4px;
+}
+
+.nav-btn.active {
+  background: #fff4f1;
+  border-color: #ff4d2d;
+}
+
+.user-p{
+  display:inline;
+  margin : 0 0 6px 6px;
+  position: relative;
+  top: -2.5px;
+}

@@ -1,0 +1,340 @@
+/* *{
+  padding : 0px;
+  margin:0px;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px 10px;
+}
+
+.logo {
+  color: rgb(255, 145, 0);
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar ul li {
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+  font-size: 1.2rem;
+}
+
+.signin {
+  padding: 8px 18px;
+  border-radius: 20px;
+    border: 1px solid #ff5200;
+    background-color: #fff;
+  background: transparent;
+  cursor: pointer;
+}
+.signin:hover {
+    background-color: #ff5200;
+    color: #fff;
+}
+
+
+.profile-wrapper {
+    position: relative;
+    cursor: pointer;
+}
+
+.profile-icon {
+    color: #333;
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-radius: 6px;
+    padding: 10px;
+    z-index: 100;
+}
+
+.profile-dropdown button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    width: 100%;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-item {
+    position: relative;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.nav-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, #ff4d4d, #ff914d);
+    transition: width 0.3s ease;
+    border-radius: 5px;
+}
+
+.nav-item:hover {
+    color: rgb(255, 145, 0);
+}
+
+.nav-item:hover::after {
+    width: 100%;
+}
+
+.nav-item.active {
+    color: rgb(255, 145, 0);
+}
+
+.nav-item.active::after {
+    width: 100%;
+    box-shadow: 0 0 10px rgba(255, 145, 0, 0.8);
+} */
+
+
+
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px 10px;
+}
+
+.logo {
+  color: rgb(255, 145, 0);
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ================= NAV LINKS ================= */
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item {
+  position: relative;
+  text-decoration: none;
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+/* underline animation */
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #ff5200, #ff914d);
+  transition: width 0.3s ease;
+  border-radius: 5px;
+}
+
+.nav-item:hover {
+  color: rgb(255, 145, 0);
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+/* ACTIVE ROUTE */
+.nav-item.active {
+  color: rgb(255, 145, 0);
+}
+
+.nav-item.active::after {
+  width: 100%;
+  box-shadow: 0 0 10px rgba(255, 145, 0, 0.7);
+}
+
+/* ================= SIGN IN BUTTON ================= */
+
+.signin {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1px solid #ff5200;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signin:hover {
+  background-color: #ff5200;
+  color: #fff;
+}
+
+/* ================= PROFILE ================= */
+
+.profile-wrapper {
+  position: relative;
+}
+
+.profile-icon {
+  color: #333;
+  cursor: pointer;
+}
+
+/* ================= PROFILE DROPDOWN ================= */
+
+.profile-dropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  width: 260px;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+.profile-dropdown p{
+  margin-bottom: 7px;
+}
+/* username & email */
+.profile-username,
+.profile-email {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.profile-username span,
+.profile-email span {
+  color: #6a5acd;
+  word-break: break-all;
+}
+
+/* logout button */
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  background-color: #2c2c2c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background-color: #000;
+}
+
+/* footer links */
+.profile-footer {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+
+.profile-footer span {
+  cursor: pointer;
+  margin: 0 6px;
+  transition: color 0.3s;
+}
+
+.profile-footer span:hover {
+  color: #ff5200;
+}
+
+
+
+
+
+.cart-icon{
+  margin-left : 10px;
+  margin-right: 10px;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;   /* small gap between cart and sign in */
+}
+
+.cart-icon-wrapper {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.cart-icon:hover {
+    color: tomato;
+    transform: scale(1.1);
+}
+
+.signin {
+    padding: 8px 18px;
+    background: tomato;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.cart-icon-wrapper {
+    position: relative;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}

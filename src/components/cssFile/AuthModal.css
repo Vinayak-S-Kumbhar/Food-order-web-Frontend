@@ -1,0 +1,51 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+}
+
+.modal {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.modal h2 {
+  margin-bottom: 20px;
+}
+
+.modal input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.modal button {
+  width: 100%;
+  padding: 10px;
+  background: #ff4f5a;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.modal span {
+  color: #ff4f5a;
+  cursor: pointer;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 20px;
+}

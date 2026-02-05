@@ -1,0 +1,124 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.items-page {
+    padding: 20px 80px;
+}
+
+.category-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* GRID */
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.item-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.item-card:hover {
+    transform: translateY(-4px);
+}
+
+/* IMAGE */
+.item-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+/* TEXT */
+.item-card h3 {
+    font-size: 15px;
+    margin: 4px 0;
+}
+
+.item-description {
+    font-size: 14px;
+    color: #4e4d4d;
+    line-height: 1.4;
+    height: 34px;
+    overflow: hidden;
+    margin: 7PX 0PX;
+}
+
+/* FOOTER */
+.item-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* BUTTON */
+.add-to-cart-btn {
+    padding: 10px 17px;
+    border: 1px solid #ff5200;
+    background-color: #fff;
+    color: #ff5200;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-to-cart-btn:hover {
+background-color: #ff5200;
+    color: #fff;
+}
+
+/* RATING */
+.item-card .stars {
+    color: #F4B400 !important; /* GOLD */
+    font-size: 14px;
+    margin: 4px 0 6px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 1px rgba(244, 180, 0, 0.5);
+}
+
+
+
+.quantity-addtoCart{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.qty-box button {
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.qty-box span {
+  min-width: 20px;
+  text-align: center;
+  font-size: 16px;
+}
